@@ -95563,24 +95563,52 @@
       "selection": "away",
       "source": "sim",
       "stake": 10.0
+    },
+    {
+      "bookmaker": null,
+      "bot": "bot_v10_1x2_newplus_v1",
+      "closing_odds": null,
+      "clv_any_pct": null,
+      "clv_pin_pct": null,
+      "country": "France",
+      "id": "d2f51960-047e-4bcd-93b5-44f4eeb4b9cb",
+      "kickoff_utc": "2026-12-18T19:45:00+00:00",
+      "league": "Coupe de France",
+      "market": "1x2",
+      "match_id": "9fe28dd4-8da3-4ccf-9a52-b34fefb7a3d5",
+      "odds_at_pick": 2.513,
+      "odds_at_pick_live": 2.43,
+      "odds_public_as_recorded": 2.513,
+      "placed_at_utc": "2026-12-18T18:48:54.832275+00:00",
+      "placed_odds": 2.51,
+      "pnl": -10.0,
+      "pnl_stored": -1.0,
+      "price_basis": "available",
+      "price_repriced": false,
+      "price_verdict": "clean",
+      "result": "lost",
+      "score": "3-0",
+      "selection": "away",
+      "source": "sim",
+      "stake": 10.0
     }
   ],
   "snapshot": {
-    "date": "2026-12-18",
-    "generated_at_utc": "2026-12-18T01:44:34.136731+00:00",
+    "date": "2026-12-19",
+    "generated_at_utc": "2026-12-19T01:39:40.300080+00:00",
     "scope": "the /performance all-time headline (bot_ledger_headline twin on the record basis: logged before kick-off, made while its strategy was ACTIVE incl. retired ones, 1x2 / OU / BTTS, settled), flat EUR 10 at the public price (since 2026-10-26 the best fresh price we found when the pick was made, <= 10 min old); a price above 1.25x Pinnacle with no other book within 5% is re-priced at the best other book (#323, 2026-10-03)"
   },
   "summary": {
     "clv_methodology": "CLV is the headline view's clv_anchor_public: placed_odds vs the sharp close (Pinnacle, else a 5+-book consensus), - 1. Median is robust to mixed-vintage closing snaps; beat-rate counts picks with CLV>0.",
     "clv_pin_beat_pct": 42.15,
-    "clv_pin_coverage_pct": 83.62,
+    "clv_pin_coverage_pct": 83.6,
     "median_clv_pin_pct": -1.7075,
-    "pnl_total": 746.16,
+    "pnl_total": 736.16,
     "price_basis_view": "bot_ledger_headline_best",
-    "roi_pct": 2.1862,
+    "roi_pct": 2.1563,
     "scope": "the /performance all-time headline (bot_ledger_headline twin on the record basis: logged before kick-off, made while its strategy was ACTIVE incl. retired ones, 1x2 / OU / BTTS, settled), flat EUR 10 at the public price (since 2026-10-26 the best fresh price we found when the pick was made, <= 10 min old); a price above 1.25x Pinnacle with no other book within 5% is re-priced at the best other book (#323, 2026-10-03)",
     "since": "2026-05-04",
-    "stake_total": 34130.0,
-    "total_bets": 3413
+    "stake_total": 34140.0,
+    "total_bets": 3414
   }
 }
