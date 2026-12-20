@@ -218341,6 +218341,18 @@
    "vip": false
   },
   {
+   "batch_id": 18231,
+   "sha256": "589a5c650d0be1361409dd9419bf300f91dcb9fcf5b77eaabcc70e36e0f1b3e0",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-17T15:31:00Z",
+   "files": [
+    "2026-12-17/18231.jsonl",
+    "2026-12-17/18231.tsr"
+   ],
+   "vip": false
+  },
+  {
    "batch_id": 18232,
    "sha256": "f660585bb66a17199c2a52974affacf73006b6d80390c07a791888a90e9ad4cf",
    "picks": 1,
@@ -218373,6 +218385,18 @@
    "files": [
     "2026-12-17/18234.jsonl",
     "2026-12-17/18234.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18235,
+   "sha256": "b455f0062b5f416573c30d9aeb4e64e755d3e6bef7799bc6b21a43bda40a5f13",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-17T16:31:00Z",
+   "files": [
+    "2026-12-17/18235.jsonl",
+    "2026-12-17/18235.tsr"
    ],
    "vip": false
   },
@@ -218483,6 +218507,18 @@
     "2026-12-17/18244.tsr"
    ],
    "vip": false
+  },
+  {
+   "batch_id": 18245,
+   "sha256": "84fcd155f0a4d87000bd963cd1a5823f74655e0db440780a168aaa42c0f5147a",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-17T20:21:00Z",
+   "files": [
+    "2026-12-17/18245.jsonl",
+    "2026-12-17/18245.tsr"
+   ],
+   "vip": true
   },
   {
    "batch_id": 18246,
@@ -218613,6 +218649,18 @@
    "files": [
     "2026-12-18/18256.jsonl",
     "2026-12-18/18256.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18257,
+   "sha256": "0c214cd01f949375fb9969723b2bc56feeb23d53b1e8714abac9f4bfd4d3bf0b",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-18T06:11:00Z",
+   "files": [
+    "2026-12-18/18257.jsonl",
+    "2026-12-18/18257.tsr"
    ],
    "vip": false
   },
@@ -218749,6 +218797,30 @@
    "vip": false
   },
   {
+   "batch_id": 18269,
+   "sha256": "cc0440c1c79c58b15a97b962c978fec63de15c73e1469a988e52f7a414691b3e",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-18T10:31:00Z",
+   "files": [
+    "2026-12-18/18269.jsonl",
+    "2026-12-18/18269.tsr"
+   ],
+   "vip": true
+  },
+  {
+   "batch_id": 18270,
+   "sha256": "7f6839b871b27f6eceb35503ec4e2128e990d2fb2e244f9298931e364b7ad1be",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-18T11:14:34Z",
+   "files": [
+    "2026-12-18/18270.jsonl",
+    "2026-12-18/18270.tsr"
+   ],
+   "vip": true
+  },
+  {
    "batch_id": 18271,
    "sha256": "e660bf7f9ac5c34701c44ecb0708001a1e63d94fcadb6f8d587baa421dac1a2a",
    "picks": 1,
@@ -218759,6 +218831,30 @@
     "2026-12-18/18271.tsr"
    ],
    "vip": false
+  },
+  {
+   "batch_id": 18272,
+   "sha256": "d9e4ac5e43b0d19f5361634d71fc13d67f1824d9d6acbeaa2aa5011a249357e9",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-18T11:46:00Z",
+   "files": [
+    "2026-12-18/18272.jsonl",
+    "2026-12-18/18272.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18273,
+   "sha256": "b1b310f0491da4ef6bc3edc01ef9174012e4d22f3197bed592fa987b6d835471",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-18T12:14:33Z",
+   "files": [
+    "2026-12-18/18273.jsonl",
+    "2026-12-18/18273.tsr"
+   ],
+   "vip": true
   },
   {
    "batch_id": 18274,
@@ -218785,6 +218881,54 @@
    "vip": false
   },
   {
+   "batch_id": 18276,
+   "sha256": "a8813058eaf02a2e585e79db2d7abf1c26ee0ce7b7faba3722b920715c1ccf42",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-18T12:44:24Z",
+   "files": [
+    "2026-12-18/18276.jsonl",
+    "2026-12-18/18276.tsr"
+   ],
+   "vip": true
+  },
+  {
+   "batch_id": 18277,
+   "sha256": "912b83277c590f8d87ce43e5a4ed316319bd88ff46d7b2ed0d07618f24fe9441",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-18T13:21:00Z",
+   "files": [
+    "2026-12-18/18277.jsonl",
+    "2026-12-18/18277.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18278,
+   "sha256": "f7208f94a7d84d12319a3fdfb6a739f9ddaabb28dd9562f25b5492653eb834b5",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-18T13:26:00Z",
+   "files": [
+    "2026-12-18/18278.jsonl",
+    "2026-12-18/18278.tsr"
+   ],
+   "vip": true
+  },
+  {
+   "batch_id": 18279,
+   "sha256": "9528fac3d01dd2447596a99bdf61cf46a6b8043dc188d4a88e9419a58bbea2cf",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-18T13:26:00Z",
+   "files": [
+    "2026-12-18/18279.jsonl",
+    "2026-12-18/18279.tsr"
+   ],
+   "vip": true
+  },
+  {
    "batch_id": 18280,
    "sha256": "4391fb792b0f1ec3c230b985432c0a7e93aaee0831bf20dcf846077933171ef9",
    "picks": 1,
@@ -218807,6 +218951,66 @@
     "2026-12-18/18281.tsr"
    ],
    "vip": false
+  },
+  {
+   "batch_id": 18282,
+   "sha256": "7554d4eb61d5f0d0495746e7d93b5bd6c619b64b0b7bc5720846ac00b9296f80",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-18T14:44:52Z",
+   "files": [
+    "2026-12-18/18282.jsonl",
+    "2026-12-18/18282.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18283,
+   "sha256": "a129651e3731f08772da91603b8e83682865644df442882f3846a1b29a95e669",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-18T14:51:00Z",
+   "files": [
+    "2026-12-18/18283.jsonl",
+    "2026-12-18/18283.tsr"
+   ],
+   "vip": true
+  },
+  {
+   "batch_id": 18284,
+   "sha256": "ba9146ac65cc4e9f9608d10c7606a6d9e10c3cc98cff030daecd750a0b4024b8",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-18T15:01:00Z",
+   "files": [
+    "2026-12-18/18284.jsonl",
+    "2026-12-18/18284.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18285,
+   "sha256": "cab37ecef913bd696d0a56f7d370a824b9b4153bb8b28bc04e359b29a01a929b",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-18T15:26:00Z",
+   "files": [
+    "2026-12-18/18285.jsonl",
+    "2026-12-18/18285.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18286,
+   "sha256": "f30fd2e1985bdd456ce454843be7bc871a2f8208fbc834e2bd66fa7626d432ac",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-18T15:26:00Z",
+   "files": [
+    "2026-12-18/18286.jsonl",
+    "2026-12-18/18286.tsr"
+   ],
+   "vip": true
   },
   {
    "batch_id": 18287,
@@ -218841,6 +219045,102 @@
    "files": [
     "2026-12-18/18289.jsonl",
     "2026-12-18/18289.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18290,
+   "sha256": "03dc6ef8546c5baa6df33069fcf62b72da478913c68914d9451a4e078be75dfe",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-18T16:51:01Z",
+   "files": [
+    "2026-12-18/18290.jsonl",
+    "2026-12-18/18290.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18291,
+   "sha256": "003d6f252a935fee1ea79690d8c43d163ba52c4d2fa845a74d0604783ebb6cca",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-18T17:01:00Z",
+   "files": [
+    "2026-12-18/18291.jsonl",
+    "2026-12-18/18291.tsr"
+   ],
+   "vip": true
+  },
+  {
+   "batch_id": 18292,
+   "sha256": "974e025830babf1a98e0c1b26fdec68ce37561b9d2294cc505139d5edaeec532",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-18T17:41:00Z",
+   "files": [
+    "2026-12-18/18292.jsonl",
+    "2026-12-18/18292.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18293,
+   "sha256": "cbf7d5013a02681b70f4daf662c1464253ed71c625e69ed770e9e5897bc1be30",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-18T17:46:00Z",
+   "files": [
+    "2026-12-18/18293.jsonl",
+    "2026-12-18/18293.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18294,
+   "sha256": "a7291840d756ce788f66499c2184181f4a77f738129c8e7bab2fc3bcbcd25857",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-18T17:56:00Z",
+   "files": [
+    "2026-12-18/18294.jsonl",
+    "2026-12-18/18294.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18295,
+   "sha256": "3d3abda5e2e4d0685f38c83f5992607ccc2627a569dff44f9d5e3ec8bc474b6f",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-18T18:06:00Z",
+   "files": [
+    "2026-12-18/18295.jsonl",
+    "2026-12-18/18295.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18296,
+   "sha256": "5aa637175fd3602986b7bffc8d3f915bf264c0b93e7f385c75152478e5aceeec",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-18T18:06:00Z",
+   "files": [
+    "2026-12-18/18296.jsonl",
+    "2026-12-18/18296.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18297,
+   "sha256": "9e1c5dd8a97f6a93b67c4979da9265dc9fd345f0bfe6d591aa980ab927a8eb5b",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-18T18:06:01Z",
+   "files": [
+    "2026-12-18/18297.jsonl",
+    "2026-12-18/18297.tsr"
    ],
    "vip": false
   },
@@ -218881,6 +219181,78 @@
    "vip": false
   },
   {
+   "batch_id": 18301,
+   "sha256": "0e3ecc8a64f0707742e90eb1d80e303af64e29845c579d21bc1c981e13a0393d",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-18T20:31:00Z",
+   "files": [
+    "2026-12-18/18301.jsonl",
+    "2026-12-18/18301.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18302,
+   "sha256": "4b1689ac3dbcf09f4d8b405dc9581cb6aea6e70052ed17d4a9da3f122a09f1d0",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-18T22:06:00Z",
+   "files": [
+    "2026-12-18/18302.jsonl",
+    "2026-12-18/18302.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18303,
+   "sha256": "4732dcb8d6c0ba323b51b7e9ba1432d51d3cd4e83f99f1c81a81925ecfc77852",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-18T22:06:00Z",
+   "files": [
+    "2026-12-18/18303.jsonl",
+    "2026-12-18/18303.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18304,
+   "sha256": "a3623d1f7449ea0672859df9d2e662f25c988c6eca390f8f5e8bbd4d7f2317f1",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-18T22:11:00Z",
+   "files": [
+    "2026-12-18/18304.jsonl",
+    "2026-12-18/18304.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18305,
+   "sha256": "33eef75e8c645586fa2ea5842fb41422e039692674a63320f5fe6eb633d586e2",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-18T22:21:00Z",
+   "files": [
+    "2026-12-18/18305.jsonl",
+    "2026-12-18/18305.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18306,
+   "sha256": "547982d2b00b1d1dcf3732fce5cbb2003ac2fb1d0fb9f500c52a35c9c3a4050c",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-18T22:26:00Z",
+   "files": [
+    "2026-12-18/18306.jsonl",
+    "2026-12-18/18306.tsr"
+   ],
+   "vip": false
+  },
+  {
    "batch_id": 18307,
    "sha256": "2bf712f51348414539e6f46f9b6b5cb895e78871d2b99f0999e53f19498a0c14",
    "picks": 1,
@@ -218889,6 +219261,1278 @@
    "files": [
     "2026-12-18/18307.jsonl",
     "2026-12-18/18307.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18308,
+   "sha256": "e038ef79ed05ea09c97df3bb82a5a5f5fd4abe682b75997e1a6add10fd33b6f1",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T00:11:00Z",
+   "files": [
+    "2026-12-19/18308.jsonl",
+    "2026-12-19/18308.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18309,
+   "sha256": "915b21debeb9dc2bcbc8314256a86cfc3cb9d526484d8195819da2dc7fb96237",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T00:31:00Z",
+   "files": [
+    "2026-12-19/18309.jsonl",
+    "2026-12-19/18309.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18310,
+   "sha256": "e3b9ca70c67f8dd0ea0fbb49fe9863176646579e0ec2fd3cc8ec85a6a8868b58",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T02:01:00Z",
+   "files": [
+    "2026-12-19/18310.jsonl",
+    "2026-12-19/18310.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18311,
+   "sha256": "5a2a66f08f710ff27ef964ae355e680072a93de1b5dd0842c53b464e87ca7584",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T02:06:00Z",
+   "files": [
+    "2026-12-19/18311.jsonl",
+    "2026-12-19/18311.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18312,
+   "sha256": "3b306a86598747e1c1250d0199387c6c73fdbdcc954a4fdc89ce44bf3ca1a8a0",
+   "picks": 2,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T02:31:00Z",
+   "files": [
+    "2026-12-19/18312.jsonl",
+    "2026-12-19/18312.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18313,
+   "sha256": "0202c3dd732dd48c2bb7728618feabaccd39d4fa6d66e425643d96ad0772de78",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T02:36:00Z",
+   "files": [
+    "2026-12-19/18313.jsonl",
+    "2026-12-19/18313.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18314,
+   "sha256": "eadeec9c233608caf5fedba39d41224fa0b58e256ba1732b42f83723548bb898",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T02:56:00Z",
+   "files": [
+    "2026-12-19/18314.jsonl",
+    "2026-12-19/18314.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18315,
+   "sha256": "cbf7f12d41b1c9a538673520f5958f5e3e80de3ed37a2cfa8bcadbc0cda594d8",
+   "picks": 2,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T03:06:00Z",
+   "files": [
+    "2026-12-19/18315.jsonl",
+    "2026-12-19/18315.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18316,
+   "sha256": "0f91f9210053f1e80fdb00509a2ec5db193d8aed6b741de0d9181473fa5cb020",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T03:31:00Z",
+   "files": [
+    "2026-12-19/18316.jsonl",
+    "2026-12-19/18316.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18317,
+   "sha256": "acabaf6c91e6fe15536e58f4f7d1e496cc55706a3bbdf5504a1a0a83e5206f50",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T03:36:00Z",
+   "files": [
+    "2026-12-19/18317.jsonl",
+    "2026-12-19/18317.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18318,
+   "sha256": "1d446f31a89072eff01de1b2b597282faf482ec60a00a45f4573ab5d482ec0b7",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T03:51:00Z",
+   "files": [
+    "2026-12-19/18318.jsonl",
+    "2026-12-19/18318.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18319,
+   "sha256": "1674eaf6876ca3e714db7f8a61b97ced999243fcca5c8053d6f6bac917200889",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T03:56:00Z",
+   "files": [
+    "2026-12-19/18319.jsonl",
+    "2026-12-19/18319.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18320,
+   "sha256": "074a9672929c24cc779fcd0d42fb83a0fe97ce2a7b0f7c856d6cdbeb8fc6402f",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T04:06:00Z",
+   "files": [
+    "2026-12-19/18320.jsonl",
+    "2026-12-19/18320.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18321,
+   "sha256": "41f67a622443a4c1f1b297f8edb7100aa22e0337df1abc20fd190ece2e319321",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T04:11:00Z",
+   "files": [
+    "2026-12-19/18321.jsonl",
+    "2026-12-19/18321.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18322,
+   "sha256": "451506281ecc07ac33b197424bfda3a05fbf88b2a50ca5d14e03bb0dea2d980f",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T04:15:12Z",
+   "files": [
+    "2026-12-19/18322.jsonl",
+    "2026-12-19/18322.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18323,
+   "sha256": "c68658761aa76003e68fdc00d91984c8ed48c01758cd65ef04572446966d35e2",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T04:26:00Z",
+   "files": [
+    "2026-12-19/18323.jsonl",
+    "2026-12-19/18323.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18324,
+   "sha256": "9c4104008a35855e111da11bbe0140213074eb888dcad404b37ed164e041c3e2",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T04:36:00Z",
+   "files": [
+    "2026-12-19/18324.jsonl",
+    "2026-12-19/18324.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18325,
+   "sha256": "00181e8e476d1f3b3098e57c784c36ea1aa3d175c12e5afa5cc50400443d006f",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T04:44:45Z",
+   "files": [
+    "2026-12-19/18325.jsonl",
+    "2026-12-19/18325.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18326,
+   "sha256": "25f5c8f1794277fd339d81dc6f76b691d4d4158773bf07a1338f9ecedffa66ea",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T04:56:00Z",
+   "files": [
+    "2026-12-19/18326.jsonl",
+    "2026-12-19/18326.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18327,
+   "sha256": "2a0d9b91b07ffd97e7d4d6b19546dc751ce42fccdf7749251027aea94eed8eff",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T05:06:00Z",
+   "files": [
+    "2026-12-19/18327.jsonl",
+    "2026-12-19/18327.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18328,
+   "sha256": "8b19eeb9c715a61528596b46f7861a0632bf9d7a83ce96dfbcb18faded819623",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T05:14:51Z",
+   "files": [
+    "2026-12-19/18328.jsonl",
+    "2026-12-19/18328.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18329,
+   "sha256": "394c748d75a86f338f243d32d90c05f5538c2e81234072737b81cb2168a36e09",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T05:31:00Z",
+   "files": [
+    "2026-12-19/18329.jsonl",
+    "2026-12-19/18329.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18330,
+   "sha256": "c1be7bd3a9236ac9ff73f8386c8d3ef1e5eebce668d7142fd208b057f487788a",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T05:31:01Z",
+   "files": [
+    "2026-12-19/18330.jsonl",
+    "2026-12-19/18330.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18331,
+   "sha256": "3f7c312b7e4913f13efe47ee44ec22c3e896eed629995e149c9f6bb4755f5d08",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T05:45:10Z",
+   "files": [
+    "2026-12-19/18331.jsonl",
+    "2026-12-19/18331.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18332,
+   "sha256": "687e3fc9e293a69b0b78a00f7dce72a6c805c30a8425c4bc512f58d5228e51e5",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T06:06:00Z",
+   "files": [
+    "2026-12-19/18332.jsonl",
+    "2026-12-19/18332.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18333,
+   "sha256": "a26ff6e99245eef380d8b120b23b5da7e36582770912fd416e44f0a5585d0623",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T06:11:00Z",
+   "files": [
+    "2026-12-19/18333.jsonl",
+    "2026-12-19/18333.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18334,
+   "sha256": "391daa68e7675773101c181d5f70edb9d6d84d150c1e837f06b074b178da5be7",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T06:15:20Z",
+   "files": [
+    "2026-12-19/18334.jsonl",
+    "2026-12-19/18334.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18336,
+   "sha256": "0bcc8ef296be7a46e48bca527848e610c1756475f22c2d135040c87639190774",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T06:31:01Z",
+   "files": [
+    "2026-12-19/18336.jsonl",
+    "2026-12-19/18336.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18337,
+   "sha256": "e62a02c1afb0ac39e31eb726bb35a92134c62fca878e4f3ef94d511e230a10ad",
+   "picks": 2,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T06:36:00Z",
+   "files": [
+    "2026-12-19/18337.jsonl",
+    "2026-12-19/18337.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18338,
+   "sha256": "caa9c95616953c19c4d163bd896ce4e42b9d4cc546a34b36ca35decd888fdb7a",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T06:36:00Z",
+   "files": [
+    "2026-12-19/18338.jsonl",
+    "2026-12-19/18338.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18339,
+   "sha256": "0fbf67726b67cb5b785ee6078fbb9096f5941c6776525751ffa349fbd2d6c906",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T06:44:49Z",
+   "files": [
+    "2026-12-19/18339.jsonl",
+    "2026-12-19/18339.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18340,
+   "sha256": "bb48e5158784590cbf72fbdb2287893771c848ed21cff241f887f40b0773b7b9",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T07:01:00Z",
+   "files": [
+    "2026-12-19/18340.jsonl",
+    "2026-12-19/18340.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18341,
+   "sha256": "307c7b8f542b204c815366b6283cfa96e2eb16059262cbaa1d8f53d034218bfc",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T07:06:01Z",
+   "files": [
+    "2026-12-19/18341.jsonl",
+    "2026-12-19/18341.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18342,
+   "sha256": "010d854cc923c33f72be829ceb1744ca332273e5ad1406c40d5c568cc0ed4445",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T07:31:00Z",
+   "files": [
+    "2026-12-19/18342.jsonl",
+    "2026-12-19/18342.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18343,
+   "sha256": "258a487ef0871e0d41dda400a1a847e37e484f4f1ad66008aa437bf665bbf870",
+   "picks": 2,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T07:31:01Z",
+   "files": [
+    "2026-12-19/18343.jsonl",
+    "2026-12-19/18343.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18344,
+   "sha256": "1fb856350e58d3207349b78a1c08ec57fc3d3d0dd5b0ff326a4571968a56f2c8",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T07:31:01Z",
+   "files": [
+    "2026-12-19/18344.jsonl",
+    "2026-12-19/18344.tsr"
+   ],
+   "vip": true
+  },
+  {
+   "batch_id": 18345,
+   "sha256": "20d2e671a0473e9561b482e40913da96685cc03a67375e6f21d6341eb0eba939",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T08:01:00Z",
+   "files": [
+    "2026-12-19/18345.jsonl",
+    "2026-12-19/18345.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18346,
+   "sha256": "4de3d99d09bcbb4d81751429be6de5ef90ecbc46560433fd2f5095540289b52a",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T08:06:01Z",
+   "files": [
+    "2026-12-19/18346.jsonl",
+    "2026-12-19/18346.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18347,
+   "sha256": "954f1ba78cd5245f45b41cd6d4bf497d3166db391c35923d4c307c0a48d254bd",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T08:15:31Z",
+   "files": [
+    "2026-12-19/18347.jsonl",
+    "2026-12-19/18347.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18348,
+   "sha256": "38852468c35771366b7e7d176276f81a096180ea15357ccc7c7d56bb9d74e8c8",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T08:21:00Z",
+   "files": [
+    "2026-12-19/18348.jsonl",
+    "2026-12-19/18348.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18349,
+   "sha256": "c39ccc1ac5f0001358d1ec8fba4ddfaf2fa40e8ecfce3aeeb23b5bf879a5e7e6",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T08:21:01Z",
+   "files": [
+    "2026-12-19/18349.jsonl",
+    "2026-12-19/18349.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18350,
+   "sha256": "6586c5c20169a16ff5efe0a79940aa3371f9c3e393cef8b47b9cca049a40b988",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T08:26:00Z",
+   "files": [
+    "2026-12-19/18350.jsonl",
+    "2026-12-19/18350.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18351,
+   "sha256": "f08bd4d3586df67a388540717d7a7d8418c91822c15498ea8f8f3923b7d598d6",
+   "picks": 2,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T08:26:01Z",
+   "files": [
+    "2026-12-19/18351.jsonl",
+    "2026-12-19/18351.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18352,
+   "sha256": "7df9212068e8591a57101e92e537a7bbabfc9945ae44f9217d18ae292efb84f0",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T08:26:01Z",
+   "files": [
+    "2026-12-19/18352.jsonl",
+    "2026-12-19/18352.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18353,
+   "sha256": "cd4bbc0fdcdb6eea3dfacf2ad8aa0fc2273eabf5c0e6dee824ac5fe2fb094d02",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T08:31:00Z",
+   "files": [
+    "2026-12-19/18353.jsonl",
+    "2026-12-19/18353.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18354,
+   "sha256": "ee524775af1fbf7224506d573aac37980471ce04cae3eee0d41fdc7e097a7c87",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T08:36:01Z",
+   "files": [
+    "2026-12-19/18354.jsonl",
+    "2026-12-19/18354.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18355,
+   "sha256": "21951f1f4bc64bad1cdb953d99f5a0025d08826e5bf142b76514ce9a2a6fc207",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T08:36:02Z",
+   "files": [
+    "2026-12-19/18355.jsonl",
+    "2026-12-19/18355.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18356,
+   "sha256": "5bea606cb12d12c53d30a1dd8d9fbe10f9a203c4411071dd80981a3dc4133bef",
+   "picks": 2,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T08:45:01Z",
+   "files": [
+    "2026-12-19/18356.jsonl",
+    "2026-12-19/18356.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18357,
+   "sha256": "14eeab618696e1fa81fffb9f995b0f6d9eb859821fe76028ec85d226982bb4ba",
+   "picks": 2,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T08:45:01Z",
+   "files": [
+    "2026-12-19/18357.jsonl",
+    "2026-12-19/18357.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18358,
+   "sha256": "9d7ef0298a75782856a921475a81345ba1db4667447fbaba2f2c1ec5b5111769",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T09:06:00Z",
+   "files": [
+    "2026-12-19/18358.jsonl",
+    "2026-12-19/18358.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18359,
+   "sha256": "93897b219fe2950ba13df80bc58188d0be5738bbc2d778367d0610bc6cab6489",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T09:16:01Z",
+   "files": [
+    "2026-12-19/18359.jsonl",
+    "2026-12-19/18359.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18360,
+   "sha256": "91af17256f859c7dfe1962ae6990e388b94889b5452f8b360c4c2a26532578cb",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T09:16:01Z",
+   "files": [
+    "2026-12-19/18360.jsonl",
+    "2026-12-19/18360.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18361,
+   "sha256": "e238abd0e8c4514e5cbb63c7aa4f2d83eeb00c8472af1b31cf0a7cd4f323a5c9",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T09:16:01Z",
+   "files": [
+    "2026-12-19/18361.jsonl",
+    "2026-12-19/18361.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18362,
+   "sha256": "fb44ebb587f7fead6927fe5b516cc58446b12a89e0397708163aff214ad155e9",
+   "picks": 2,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T09:21:01Z",
+   "files": [
+    "2026-12-19/18362.jsonl",
+    "2026-12-19/18362.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18363,
+   "sha256": "5a9481854ca5d0b6a45eae0fd4abd923ad2ce3ac27f22f1b13d343a883af496f",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T09:31:01Z",
+   "files": [
+    "2026-12-19/18363.jsonl",
+    "2026-12-19/18363.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18364,
+   "sha256": "2828957df653006efe9ca098750f1ddab2299684b13560ced5265636200de666",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T09:36:01Z",
+   "files": [
+    "2026-12-19/18364.jsonl",
+    "2026-12-19/18364.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18365,
+   "sha256": "60726d94a3c35e0224cf42cc0a65a12f5e3f8311ee16fef53c2f6d72328bc4d3",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T09:45:40Z",
+   "files": [
+    "2026-12-19/18365.jsonl",
+    "2026-12-19/18365.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18366,
+   "sha256": "437fe73ff499dc63b45e23894c7ebd54a56ab0a9d141f42a90bd44505b48e18d",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T09:51:00Z",
+   "files": [
+    "2026-12-19/18366.jsonl",
+    "2026-12-19/18366.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18367,
+   "sha256": "25c22ff622d2d25e0e936fa39236835fb145a159906dd518f8efaf6f7d50cae7",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T10:01:00Z",
+   "files": [
+    "2026-12-19/18367.jsonl",
+    "2026-12-19/18367.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18368,
+   "sha256": "8b5e9ede7285035f1bec36c6dc80fc132586234f118c5d96fafd15a871147c3e",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T10:31:00Z",
+   "files": [
+    "2026-12-19/18368.jsonl",
+    "2026-12-19/18368.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18369,
+   "sha256": "42532b028389f425a476d2f1eb1dbadb395904b0d2965d902100dfb0c93b96e7",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T10:36:00Z",
+   "files": [
+    "2026-12-19/18369.jsonl",
+    "2026-12-19/18369.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18370,
+   "sha256": "4bae6d66f9647d8a788df7ff0ecdd5424ce5fa514311cb44ea61d37e42708ae6",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T10:41:00Z",
+   "files": [
+    "2026-12-19/18370.jsonl",
+    "2026-12-19/18370.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18371,
+   "sha256": "e01f073fb89b9cc22fdba5e4e0513fffd74a2d9de59fb29ba13b17bf5a53d143",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T10:56:01Z",
+   "files": [
+    "2026-12-19/18371.jsonl",
+    "2026-12-19/18371.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18372,
+   "sha256": "a55e23248636a75cdf579dc923a4e7b3032488b787730d36c48b4ce89ae4f07c",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T11:01:01Z",
+   "files": [
+    "2026-12-19/18372.jsonl",
+    "2026-12-19/18372.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18373,
+   "sha256": "74ca1650c17cc2ae08dc272ed074c033a4da6f39c29777a6a19326c913b3140c",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T11:06:00Z",
+   "files": [
+    "2026-12-19/18373.jsonl",
+    "2026-12-19/18373.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18374,
+   "sha256": "db779eb37e8b38ef70563794bc28901b9ae9936ad2f597e359e2d54e21039ed0",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T11:06:01Z",
+   "files": [
+    "2026-12-19/18374.jsonl",
+    "2026-12-19/18374.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18375,
+   "sha256": "5101c5c6a0c7eeaf8c41094a14381664174335ca7bcff0f354ea8a2632a096be",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T11:11:00Z",
+   "files": [
+    "2026-12-19/18375.jsonl",
+    "2026-12-19/18375.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18376,
+   "sha256": "d74f8ca8203dcb310e7578e9986bfe7283a450662fbb01e1f16393066d6fbca2",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T11:11:01Z",
+   "files": [
+    "2026-12-19/18376.jsonl",
+    "2026-12-19/18376.tsr"
+   ],
+   "vip": true
+  },
+  {
+   "batch_id": 18377,
+   "sha256": "abdb353ca4481a98dcee5ba58a76bc82a056fb4e1072c83f2ac11862bc1614ab",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T11:16:00Z",
+   "files": [
+    "2026-12-19/18377.jsonl",
+    "2026-12-19/18377.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18378,
+   "sha256": "59415b56f22f9710fa7e47644b9c3724344647f31acbae816a80dcc1b250eba7",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T11:16:01Z",
+   "files": [
+    "2026-12-19/18378.jsonl",
+    "2026-12-19/18378.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18379,
+   "sha256": "cd53e4de92921799e95a041b18936bac3bc001c0380b14c1a85f03709b198aff",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T11:21:01Z",
+   "files": [
+    "2026-12-19/18379.jsonl",
+    "2026-12-19/18379.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18380,
+   "sha256": "b6324cf01b95cb1c2111b334fb4f29f629b7c477a8ff9f39dfd2380d2353af98",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T11:36:00Z",
+   "files": [
+    "2026-12-19/18380.jsonl",
+    "2026-12-19/18380.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18381,
+   "sha256": "542e0af123aa33575336c59913fa4273da4f8341b3db398a7e2f0181f0f3cf65",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T11:36:01Z",
+   "files": [
+    "2026-12-19/18381.jsonl",
+    "2026-12-19/18381.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18382,
+   "sha256": "1081689c27d68639e1f15cdb64330b3d5b27f0769f422c9d0ae7411af9fb90f7",
+   "picks": 2,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T11:36:01Z",
+   "files": [
+    "2026-12-19/18382.jsonl",
+    "2026-12-19/18382.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18383,
+   "sha256": "2f035957c5253c653c641ac6ad51bf1fba9a40343a323cd410fe93dd3727bbaf",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T11:41:00Z",
+   "files": [
+    "2026-12-19/18383.jsonl",
+    "2026-12-19/18383.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18384,
+   "sha256": "53451da4845be2d891ca6f07880c630d09d06f5cce649607c6c2fd3e0c1420de",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T11:41:01Z",
+   "files": [
+    "2026-12-19/18384.jsonl",
+    "2026-12-19/18384.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18385,
+   "sha256": "32c03c339c7f209063ee2dfeec759715dca750b92a547a7187ad0d8335bf69f0",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T11:44:57Z",
+   "files": [
+    "2026-12-19/18385.jsonl",
+    "2026-12-19/18385.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18386,
+   "sha256": "da45f1a9e0cdb27c1232d5776549e699360eaee023973b5e876eba8a9cb9d4c6",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T11:46:02Z",
+   "files": [
+    "2026-12-19/18386.jsonl",
+    "2026-12-19/18386.tsr"
+   ],
+   "vip": true
+  },
+  {
+   "batch_id": 18387,
+   "sha256": "ae9d473c4c4ef81cd94b72a12bf063948e505cbedaddf67deab887cd9e00f312",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T12:11:00Z",
+   "files": [
+    "2026-12-19/18387.jsonl",
+    "2026-12-19/18387.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18388,
+   "sha256": "5820dad0fd942887c0b10188cec038244416f23c75612fcfc2e1e8a0198d5359",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T12:21:00Z",
+   "files": [
+    "2026-12-19/18388.jsonl",
+    "2026-12-19/18388.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18389,
+   "sha256": "f19d7b0e09329e706e81ea07ced4c53e3274a5861d59427fef5a67405f58715a",
+   "picks": 1,
+   "tsa": "https://freetsa.org/tsr",
+   "tsa_time_utc": "2026-12-19T12:41:20Z",
+   "files": [
+    "2026-12-19/18389.jsonl",
+    "2026-12-19/18389.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18390,
+   "sha256": "613df04652b7756554271be10aa7930aaf33c66703466c68665dd1bcee2adba3",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T13:06:02Z",
+   "files": [
+    "2026-12-19/18390.jsonl",
+    "2026-12-19/18390.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18391,
+   "sha256": "a869cc1740e98847b6308cfb527ae5a0cb6ba11b379366fc3fba2e76051d52f9",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T13:11:01Z",
+   "files": [
+    "2026-12-19/18391.jsonl",
+    "2026-12-19/18391.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18392,
+   "sha256": "6efbe73fac450a508cd7057c5adcbafbbd8c94b6dceca97160764286891e26fe",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T13:15:13Z",
+   "files": [
+    "2026-12-19/18392.jsonl",
+    "2026-12-19/18392.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18393,
+   "sha256": "f9f11c6c843ffb66fb95b45d1c034072aca4946a0225609ce4043557466980db",
+   "picks": 2,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T13:26:01Z",
+   "files": [
+    "2026-12-19/18393.jsonl",
+    "2026-12-19/18393.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18395,
+   "sha256": "eec8f53006f22fda9c8c818afa0779a9010741872135e2652e4b4e665843c20e",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T13:36:00Z",
+   "files": [
+    "2026-12-19/18395.jsonl",
+    "2026-12-19/18395.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18396,
+   "sha256": "a46008f8aac46174eb4f8f1395e04e5dcc7797c92838cdc5a1d8425b55ae4b76",
+   "picks": 2,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T14:06:01Z",
+   "files": [
+    "2026-12-19/18396.jsonl",
+    "2026-12-19/18396.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18397,
+   "sha256": "6281c6ff75b0b04fa8599edd48f3d723d307c6bea2556828907018bc9eb1139c",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T14:06:02Z",
+   "files": [
+    "2026-12-19/18397.jsonl",
+    "2026-12-19/18397.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18398,
+   "sha256": "53f886f29e24b3545a9184c7e25ddbf15a891ae6ecaf9ad12ccd77c20a1222d0",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T14:06:02Z",
+   "files": [
+    "2026-12-19/18398.jsonl",
+    "2026-12-19/18398.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18399,
+   "sha256": "3ebd88c54d16a20022a0fb24892467692466e904e6ca4ea0b17238419897ef07",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T14:14:57Z",
+   "files": [
+    "2026-12-19/18399.jsonl",
+    "2026-12-19/18399.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18400,
+   "sha256": "71be8350f498319675947e4041c09000c64cff1a27e48144825ca433430b20c7",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T14:31:00Z",
+   "files": [
+    "2026-12-19/18400.jsonl",
+    "2026-12-19/18400.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18401,
+   "sha256": "773f66e3faa271a7cc2ee4559f839dc899239ec4f002e560f8fc8ccbed96c01e",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T14:36:02Z",
+   "files": [
+    "2026-12-19/18401.jsonl",
+    "2026-12-19/18401.tsr"
+   ],
+   "vip": true
+  },
+  {
+   "batch_id": 18402,
+   "sha256": "e40a511994466dc8b833100eec82a560d6c041c7cfdc61e7727f48a9ee25a374",
+   "picks": 2,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T15:06:01Z",
+   "files": [
+    "2026-12-19/18402.jsonl",
+    "2026-12-19/18402.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18403,
+   "sha256": "5e34a1951a9d0ae69f6f3b781cef2e6d5ea4f79613144a1264512b1061cb619a",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T15:06:02Z",
+   "files": [
+    "2026-12-19/18403.jsonl",
+    "2026-12-19/18403.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18410,
+   "sha256": "cbba5f2edd79c9ca33ed87bf39d9e952c7e991f2a7f25ec7e0bc1c32e123cec9",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T15:44:43Z",
+   "files": [
+    "2026-12-19/18410.jsonl",
+    "2026-12-19/18410.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18411,
+   "sha256": "037914eadc54c45172019c74d3732058f1fe42ce7e618b2e143748c55c3b1379",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T15:51:00Z",
+   "files": [
+    "2026-12-19/18411.jsonl",
+    "2026-12-19/18411.tsr"
+   ],
+   "vip": true
+  },
+  {
+   "batch_id": 18412,
+   "sha256": "06fcc72d6a8efc53748529b4526cc23ea5c5d250647718925bfe8f897d1af5a8",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T15:51:01Z",
+   "files": [
+    "2026-12-19/18412.jsonl",
+    "2026-12-19/18412.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18415,
+   "sha256": "a7fc0d53594d4fc0fc2d584d8cb586ca16b3892c700894aeef280f9c210e3655",
+   "picks": 2,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T16:26:00Z",
+   "files": [
+    "2026-12-19/18415.jsonl",
+    "2026-12-19/18415.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18416,
+   "sha256": "1fb5e17b851d0fd641f700244f3608b32c6bf702c1158977ff181d966cbb160f",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T16:31:00Z",
+   "files": [
+    "2026-12-19/18416.jsonl",
+    "2026-12-19/18416.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18417,
+   "sha256": "1f0bd0cef161f5365d538b617de3fcd009af421eb2b9cebfe04781ada0d4e3ef",
+   "picks": 2,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T16:31:01Z",
+   "files": [
+    "2026-12-19/18417.jsonl",
+    "2026-12-19/18417.tsr"
+   ],
+   "vip": true
+  },
+  {
+   "batch_id": 18418,
+   "sha256": "45f4f3d3ff4c5507af9366cf41c0c6e298d5a6cfc968ba8b5395d2630b45631d",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T16:36:01Z",
+   "files": [
+    "2026-12-19/18418.jsonl",
+    "2026-12-19/18418.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18419,
+   "sha256": "efc602a605e6902ebb05c594dd607f15afd3a717207e6a83e262ae43ca6fa50a",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T16:36:02Z",
+   "files": [
+    "2026-12-19/18419.jsonl",
+    "2026-12-19/18419.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18420,
+   "sha256": "4b791da5b71e49206ec215859c1b94de95e29a8ed8991017782953ede0f5a513",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T17:06:00Z",
+   "files": [
+    "2026-12-19/18420.jsonl",
+    "2026-12-19/18420.tsr"
+   ],
+   "vip": true
+  },
+  {
+   "batch_id": 18423,
+   "sha256": "c1f86f21851140a55bb80e39e2abc18971a8071e7f3cee0432d9e0284733a4e3",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T18:51:00Z",
+   "files": [
+    "2026-12-19/18423.jsonl",
+    "2026-12-19/18423.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18424,
+   "sha256": "4f7ff58e76e30b775aa55717c4f094749d8e3de179dc49f4346e9080aafb0d6b",
+   "picks": 2,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T19:06:01Z",
+   "files": [
+    "2026-12-19/18424.jsonl",
+    "2026-12-19/18424.tsr"
+   ],
+   "vip": false
+  },
+  {
+   "batch_id": 18427,
+   "sha256": "0b8c91183f668a0be54da7b3bf09c734f7f77f86e5a0e0b65a79eb4b29a34ca0",
+   "picks": 1,
+   "tsa": "http://timestamp.digicert.com",
+   "tsa_time_utc": "2026-12-19T19:31:00Z",
+   "files": [
+    "2026-12-19/18427.jsonl",
+    "2026-12-19/18427.tsr"
    ],
    "vip": false
   }
