@@ -676,5 +676,11 @@
     "n_bets": 3427,
     "roi_pct": 2.0635,
     "sha256": "63299b1fd976f942ba3dccd593a7fc3bab242df51ec3a9b315e7df8e1431999e"
+  },
+  "2026-12-30": {
+    "generated_at_utc": "2026-12-30T02:59:05.046515+00:00",
+    "n_bets": 3430,
+    "roi_pct": 2.0792,
+    "sha256": "3b3c77de480dd1eb1ae86f7c9d26d5bdf2347bdadefd3c4240c84ffeaa59d1f7"
   }
 }
